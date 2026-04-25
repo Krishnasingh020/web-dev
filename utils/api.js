@@ -10,10 +10,8 @@ const api = axios.create({
 // Request interceptor
 api.interceptors.request.use(
   config => {
-    // Fulfill assignment requirement by doing something in interceptor
     console.log(`[Request Interceptor] Starting Request: ${config.method.toUpperCase()} ${config.url}`);
     
-    // Can also add a custom header as an example
     config.headers['X-Custom-Header'] = 'Nextjs-CRUD-Assignment';
     
     return config;
